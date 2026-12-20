@@ -1,0 +1,21 @@
+{
+  "name": "myportfolio",
+  "version": "2.0.0",
+  "private": true,
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "set-admin": "node scripts/set-admin.js",
+    "export-static": "node scripts/export-static.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "multer": "^2.0.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "myportfolio",
+  "version": "2.0.0",
+  "private": true,
+  "main": "Admin panel/server.js",
+  "engines": { "node": "20.18.0" },
+  "scripts": {
+    "start": "node \"Admin panel/server.js\"",
+    "set-admin": "node \"Admin panel/scripts/set-admin.js\"",
+    "export-static": "node \"Admin panel/scripts/export-static.js\""
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "better-sqlite3": "^11.8.1",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "multer": "^2.0.0"
+  }
+}

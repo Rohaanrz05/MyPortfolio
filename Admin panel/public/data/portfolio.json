@@ -1,0 +1,257 @@
+{
+  "profile": {
+    "id": 1,
+    "name": "M. Rohaan Zahid",
+    "title": "AI Programmer & Developer",
+    "bio": "Computer Science and Artificial Intelligence undergraduate at Sir Syed CASE Institute of Technology and SZABIST Islamabad with a strong focus on AI, software development, and emerging technologies. Hands-on experience in C++, Python, database management, full-stack web development, and machine learning pipelines. Co-founder and digital creator building automated business solutions, responsive web platforms, and self-published non-fiction books.",
+    "location": "Street 08, House 420, FMC A Block, B-17 MultiGarden, Islamabad",
+    "email": "rohaanzahid.04@gmail.com",
+    "phone": "03338705793",
+    "github": "https://github.com/Rohaanrz05",
+    "linkedin": "https://www.linkedin.com/in/rohaan-zahid-510850400/",
+    "cv_url": "https://drive.google.com/file/d/1dYY_z03Ax_fhmrKHXxkyNUVDHeym-0Xu/view?usp=sharing",
+    "cv": {
+      "source": "drive",
+      "status": "Google Drive file",
+      "file": "./cv.pdf",
+      "preview": "https://drive.google.com/file/d/1dYY_z03Ax_fhmrKHXxkyNUVDHeym-0Xu/preview",
+      "download": "https://drive.google.com/uc?export=download&id=1dYY_z03Ax_fhmrKHXxkyNUVDHeym-0Xu",
+      "original": "https://drive.google.com/file/d/1dYY_z03Ax_fhmrKHXxkyNUVDHeym-0Xu/view?usp=sharing",
+      "id": "1dYY_z03Ax_fhmrKHXxkyNUVDHeym-0Xu"
+    }
+  },
+  "buttons": [
+    {
+      "id": 1,
+      "label": "Author Portal",
+      "url": "https://books.rohaanzahid.space",
+      "icon": "📚",
+      "is_external": 1,
+      "position": "header"
+    },
+    {
+      "id": 2,
+      "label": "Rohzex Website",
+      "url": "https://rohzex.rohaanzahid.space",
+      "icon": "🚀",
+      "is_external": 1,
+      "position": "header",
+      "sort_order": 2,
+      "is_active": 1
+    }
+  ],
+  "skills": [
+    {
+      "id": 5,
+      "name": "Python Development",
+      "category": "Languages & Systems",
+      "proficiency": 92
+    },
+    {
+      "id": 1,
+      "name": "Supervised & Predictive ML",
+      "category": "AI & Machine Learning",
+      "proficiency": 90
+    },
+    {
+      "id": 2,
+      "name": "Data Cleaning & Feature Engineering",
+      "category": "AI & Machine Learning",
+      "proficiency": 88
+    },
+    {
+      "id": 4,
+      "name": "Data Visualization (Matplotlib)",
+      "category": "AI & Machine Learning",
+      "proficiency": 85
+    },
+    {
+      "id": 6,
+      "name": "C++ Core & Data Structures",
+      "category": "Languages & Systems",
+      "proficiency": 85
+    },
+    {
+      "id": 3,
+      "name": "Model Evaluation & Optimization",
+      "category": "AI & Machine Learning",
+      "proficiency": 82
+    },
+    {
+      "id": 8,
+      "name": "Relational DB (MySQL, phpMyAdmin)",
+      "category": "Languages & Systems",
+      "proficiency": 80
+    },
+    {
+      "id": 7,
+      "name": "C# Programming",
+      "category": "Languages & Systems",
+      "proficiency": 78
+    }
+  ],
+  "experiences": [
+    {
+      "id": 3,
+      "role": "Python Programming Intern",
+      "company": "CodeAlpha",
+      "period": "May 2026 - June 2026",
+      "status": "Completed",
+      "points": "Developed Python-based applications and automation solutions.\nApplied OOP concepts and software development best practices.\nTested, debugged, and optimized code for improved performance.\nCollaborated on real-world projects to enhance programming and problem-solving skills.",
+      "cert_url": "",
+      "rec_url": "",
+      "report_url": ""
+    },
+    {
+      "id": 2,
+      "role": "Artificial Intelligence Intern",
+      "company": "Decode Labs (Govt. Registered Enterprise)",
+      "period": "June 2026 - August 2026",
+      "status": "Completed",
+      "points": "Developed AI and Machine Learning projects using Python and modern AI tools.\nBuilt and tested intelligent applications, including chatbot and automation solutions.\nPerformed data preprocessing, analysis, and model evaluation to improve project performance.\nApplied programming concepts to solve real-world problems and optimize workflows.\nStrengthened practical skills in Artificial Intelligence, software development, and problem-solving.",
+      "cert_url": "https://drive.google.com/file/d/1g-ckWz8VBy9OtYSCeb7KsPu8k64CAx1M/view?usp=sharing",
+      "rec_url": "https://drive.google.com/file/d/1-bHXXejIb8t_GXyeOm2qH40ZjE9LIo5g/view?usp=sharing",
+      "report_url": ""
+    },
+    {
+      "id": 1,
+      "role": "Machine Learning Intern",
+      "company": "FlyRank.AI",
+      "period": "July 2026 - August 2026",
+      "status": "Completed",
+      "points": "Assisted in developing and testing Machine Learning models for real-world applications.\nPerformed data collection, cleaning, preprocessing, and feature engineering for model training.\nWorked with Python libraries such as NumPy, Pandas, Scikit-learn, and Matplotlib.\nAnalyzed datasets and generated insights to support AI-driven solutions.\nParticipated in model evaluation, optimization, and performance improvement.\nCollaborated with team members using Git/GitHub for project management and version control.\nGained practical experience in Machine Learning workflows, data analysis, and AI development.",
+      "cert_url": "https://drive.google.com/file/d/1tGuvZmLH7SaJ2421W5oRx3O4r2wj9es2/view?usp=sharing",
+      "rec_url": "https://drive.google.com/file/d/18-0C70YonQnxcIn3tWfp8eONE0WamhsI/view?usp=sharing",
+      "report_url": "https://drive.google.com/file/d/1T_F8eq5s5sFiE0eL1b_3lEK85ZYuvH-s/view?usp=sharing"
+    }
+  ],
+  "education": [
+    {
+      "id": 1,
+      "institution": "Sir Syed CASE Institute of Technology, Islamabad",
+      "degree": "Bachelor of Science in Artificial Intelligence (BS-AI) | Expected 2028",
+      "period": "2024 - Present | 5th Semester",
+      "disciplines": "Artificial Intelligence, Machine Learning, Database Systems, Data Structures, Software Engineering, Calculus"
+    },
+    {
+      "id": 2,
+      "institution": "Punjab College Blue Area Campus, Islamabad",
+      "degree": "Intermediate in Computer Science (ICS)",
+      "period": "2022 - 2024",
+      "disciplines": "Programming Fundamentals, Logic Design, Mathematics"
+    },
+    {
+      "id": 3,
+      "institution": "SLS Montessori & High School, Islamabad",
+      "degree": "Matriculation (Computer Science)",
+      "period": "2020 - 2022",
+      "disciplines": "Computer Science, Mathematics, Physical Sciences"
+    }
+  ],
+  "projects": [
+    {
+      "id": 6,
+      "title": "JF-17 Fighter Simulation Game",
+      "description": "Programmed a 2D arcade shooter simulation game tracking keyboard inputs, bounding checks, and linear object movement paths within C#.",
+      "github_url": "https://github.com/Rohaanrz05/jf-17-shooting-game-",
+      "live_url": "",
+      "image_url": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=500&auto=format&fit=crop&q=60",
+      "tags": "C# Core, Game Loop"
+    },
+    {
+      "id": 5,
+      "title": "books.rohaanzahid.space",
+      "description": "Official author and publication portal designed and maintained to present historical manuscripts, book landing pages, and interactive reviews.",
+      "github_url": "https://github.com/Rohaanrz05",
+      "live_url": "https://books.rohaanzahid.space",
+      "image_url": "",
+      "tags": "Live Platform, Web Architecture"
+    },
+    {
+      "id": 4,
+      "title": "Hospital Database Management System",
+      "description": "Engineered a clinical data management system handling patient records, appointments, doctor allocations, and indexed database queries safely.",
+      "github_url": "https://github.com/Rohaanrz05",
+      "live_url": "",
+      "image_url": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=500&auto=format&fit=crop&q=60",
+      "tags": "OOP Logic, MySQL"
+    },
+    {
+      "id": 3,
+      "title": "AI Impact on Society Research",
+      "description": "Conducted a comprehensive research study analyzing the influence, ethical considerations, cybersecurity dynamics, and societal implications of AI across industries.",
+      "github_url": "https://github.com/Rohaanrz05/AI-Impact-on-society",
+      "live_url": "",
+      "image_url": "",
+      "tags": "Data Analysis, Research, Ethics"
+    },
+    {
+      "id": 2,
+      "title": "Airline Reservation Management System",
+      "description": "Designed and developed a reservation management system implementing flight booking, cancellation, passenger handling, and automated ticket generation in C++.",
+      "github_url": "https://github.com/Rohaanrz05/airline-reservation-system-",
+      "live_url": "",
+      "image_url": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=500&auto=format&fit=crop&q=60",
+      "tags": "C++ Core, Databases, File I/O"
+    },
+    {
+      "id": 1,
+      "title": "AI Smart Route Optimization System",
+      "description": "Developed an AI-powered route optimization system to determine efficient travel paths using machine learning and data analysis techniques with an interactive Streamlit UI.",
+      "github_url": "https://github.com/Rohaanrz05/Smart-Route-detection-system",
+      "live_url": "",
+      "image_url": "https://images.unsplash.com/photo-1524661135-423995f22d0b?w=500&auto=format&fit=crop&q=60",
+      "tags": "Python, Streamlit, ML"
+    }
+  ],
+  "certificates": [
+    {
+      "id": 6,
+      "title": "Claude 101 Certificate",
+      "issuer": "ANTHROPIC",
+      "issue_date": "Claude 101 Certified",
+      "pdf_url": "https://drive.google.com/file/d/1IN2r3Rz3knx1o3iXrg3eKCQCnJabMFd8/view?usp=sharing",
+      "badge_icon": "🤖"
+    },
+    {
+      "id": 5,
+      "title": "Decode Labs Recommendation",
+      "issuer": "DECODE LABS",
+      "issue_date": "Formal Reference",
+      "pdf_url": "https://drive.google.com/file/d/1-bHXXejIb8t_GXyeOm2qH40ZjE9LIo5g/view?usp=sharing",
+      "badge_icon": "📜"
+    },
+    {
+      "id": 4,
+      "title": "Decodes Lab Certificate",
+      "issuer": "DECODELABS VIRTUAL INTERNSHIP",
+      "issue_date": "ID: AIA074381",
+      "pdf_url": "https://drive.google.com/file/d/1g-ckWz8VBy9OtYSCeb7KsPu8k64CAx1M/view?usp=sharing",
+      "badge_icon": "🎓"
+    },
+    {
+      "id": 3,
+      "title": "FlyRank Progress Report",
+      "issuer": "FlyRank.AI",
+      "issue_date": "Performance Assessment",
+      "pdf_url": "https://drive.google.com/file/d/1T_F8eq5s5sFiE0eL1b_3lEK85ZYuvH-s/view?usp=sharing",
+      "badge_icon": "📊"
+    },
+    {
+      "id": 2,
+      "title": "FlyRank Recommendation",
+      "issuer": "FlyRank.AI",
+      "issue_date": "Official Commendation",
+      "pdf_url": "https://drive.google.com/file/d/18-0C70YonQnxcIn3tWfp8eONE0WamhsI/view?usp=sharing",
+      "badge_icon": "📑"
+    },
+    {
+      "id": 1,
+      "title": "FlyRank.AI Certificate",
+      "issuer": "FlyRank.AI",
+      "issue_date": "ML Track Completion",
+      "pdf_url": "https://drive.google.com/file/d/1tGuvZmLH7SaJ2421W5oRx3O4r2wj9es2/view?usp=sharing",
+      "badge_icon": "📈"
+    }
+  ]
+}

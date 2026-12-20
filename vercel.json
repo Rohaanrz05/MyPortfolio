@@ -1,0 +1,5 @@
+{
+  "outputDirectory": "Admin panel/public",
+  "cleanUrls": true,
+  "trailingSlash": false
+}

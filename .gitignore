@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+.env
+.env.*
+uploads/
+*.db-wal
+*.db-shm
+Admin panel/uploads/
